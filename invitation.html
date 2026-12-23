@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F4D3A" />
+
+  <title>Elakkiyadharani &amp; Vijay Krishna — Wedding Invitation</title>
+  <meta name="description" content="You are invited to our wedding on 20 January 2027, Kalayarkovil" />
+
+  <!-- Open Graph / WhatsApp / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Elakkiyadharani &amp; Vijay Krishna Wedding Invitation" />
+  <meta property="og:description" content="You are invited to our wedding on 20 January 2027, Kalayarkovil" />
+  <meta property="og:url" content="https://dharani-vijay-invite.vercel.app/" />
+  <meta property="og:image" content="https://dharani-vijay-invite.vercel.app/preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Elakkiyadharani &amp; Vijay Krishna Wedding Invitation" />
+  <meta name="twitter:description" content="You are invited to our wedding on 20 January 2027, Kalayarkovil" />
+  <meta name="twitter:image" content="https://dharani-vijay-invite.vercel.app/preview.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230F4D3A'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23C58F7E' stroke-width='2'/%3E%3Cpath d='M32 14c5 7 9 14 0 24-9-10-5-17 0-24zm-14 10c7 2 13 7 14 16-9-1-13-7-14-16zm28 0c-1 9-5 15-14 16 1-9 7-14 14-16z' fill='%23F2C9C4' opacity='0.88'/%3E%3Ccircle cx='32' cy='42' r='3' fill='%23E6C2B4'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts CDN only -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/invitation.css" />
+</head>
+<body class="page-invitation" data-page="invitation">
+  <!-- Thin Top Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Ambient Drifting Petals Canvas -->
+  <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Desktop Lagging Radial Glow Aura -->
+  <div id="pointer-aura" class="pointer-aura" aria-hidden="true"></div>
+
+  <!-- Particle Burst & Trail Layer -->
+  <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+
+  <!-- Iris Gold Dissolve Overlay (opens on arrival from cover) -->
+  <div id="iris-overlay" class="iris-overlay" aria-hidden="true">
+    <div class="iris-ring"></div>
+    <div class="iris-emblem">
+      <svg viewBox="0 0 120 120" class="iris-lotus" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M60 18 C72 36, 76 58, 60 76 C44 58, 48 36, 60 18 Z" />
+          <path d="M36 32 C54 38, 64 54, 60 76 C40 68, 30 50, 36 32 Z" />
+          <path d="M84 32 C66 38, 56 54, 60 76 C80 68, 90 50, 84 32 Z" />
+          <path d="M22 54 C42 52, 54 62, 60 76 C42 82, 26 72, 22 54 Z" />
+          <path d="M98 54 C78 52, 66 62, 60 76 C78 82, 94 72, 98 54 Z" />
+          <circle cx="60" cy="60" r="46" stroke-dasharray="2 5" opacity="0.55" />
+        </g>
+      </svg>
+      <span class="iris-monogram" data-bind-monogram></span>
+    </div>
+  </div>
+
+  <!-- Floating Utility Pills -->
+  <nav class="floating-utils" aria-label="Invitation controls">
+    <div class="util-left">
+      <a id="back-cover-link" href="index.html" class="util-pill util-pill--back">
+        <svg viewBox="0 0 20 20" class="util-icon" aria-hidden="true">
+          <path d="M12.5 5 7.5 10l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span id="back-cover-label"></span>
+      </a>
+    </div>
+    <div class="util-right">
+      <button type="button" id="music-toggle" class="util-pill util-pill--music" hidden aria-pressed="false">
+        <svg viewBox="0 0 20 20" class="util-icon music-icon-on" aria-hidden="true">
+          <path d="M13 4.5v8.2a2.3 2.3 0 1 1-1.6-2.2V6.6l-5 1.3v6.1a2.3 2.3 0 1 1-1.6-2.2V6.2L13 4.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+        </svg>
+        <svg viewBox="0 0 20 20" class="util-icon music-icon-off" aria-hidden="true">
+          <path d="M13 4.5v8.2m-6.6 1.3V6.2L13 4.5M3.5 3.5l13 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span id="music-label" class="sr-only"></span>
+      </button>
+      <button type="button" id="lang-toggle" class="util-pill util-pill--lang" aria-label="Switch language">
+        <span class="lang-opt" data-lang-opt="en"></span>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <span class="lang-opt" data-lang-opt="ta"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Print-only header ribbon -->
+  <div class="print-banner" id="print-banner" aria-hidden="true"></div>
+
+  <main class="invite-main">
+    <!-- Decorative botanical corner sprigs for main background -->
+    <svg class="botanical-corner botanical-corner--tl" viewBox="0 0 240 240" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-8 190 Q46 112 126 62 Q168 36 226 14" stroke-width="1.3" opacity="0.4" />
+        <path d="M18 158 Q62 148 90 120 Q60 116 18 158 Z" stroke-width="1" fill="currentColor" fill-opacity="0.08" />
+        <path d="M56 118 Q62 78 96 52 Q98 86 56 118 Z" stroke-width="1" fill="currentColor" fill-opacity="0.07" />
+        <path d="M98 84 Q138 92 168 72 Q132 58 98 84 Z" stroke-width="1" fill="currentColor" fill-opacity="0.08" />
+        <circle cx="96" cy="52" r="4" fill="#F2C9C4" fill-opacity="0.52" stroke="none" />
+        <circle cx="168" cy="72" r="3.5" fill="#F2C9C4" fill-opacity="0.45" stroke="none" />
+      </g>
+    </svg>
+
+    <!-- ==================================================================
+         SECTION 1 — Blessing & Editorial Folio Card
+         ================================================================== -->
+    <section id="section-folio" class="section section-folio">
+      <div class="container">
+        <article class="folio-card reveal" data-tilt-card>
+          <div class="card-sheen" aria-hidden="true"></div>
+
+          <!-- Botanical corner accents inside ivory folio -->
+          <svg class="folio-corner folio-corner--tl" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M6 56 Q6 6 56 6" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <path d="M12 52 Q12 12 52 12" fill="none" stroke="currentColor" stroke-width="0.7" opacity="0.65" />
+            <path d="M16 16 Q26 10 30 22 Q18 26 16 16 Z" fill="currentColor" opacity="0.32" />
+            <circle cx="16" cy="16" r="2.2" fill="currentColor" />
+          </svg>
+          <svg class="folio-corner folio-corner--tr" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M6 56 Q6 6 56 6" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <path d="M12 52 Q12 12 52 12" fill="none" stroke="currentColor" stroke-width="0.7" opacity="0.65" />
+            <path d="M16 16 Q26 10 30 22 Q18 26 16 16 Z" fill="currentColor" opacity="0.32" />
+            <circle cx="16" cy="16" r="2.2" fill="currentColor" />
+          </svg>
+          <svg class="folio-corner folio-corner--bl" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M6 56 Q6 6 56 6" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <path d="M12 52 Q12 12 52 12" fill="none" stroke="currentColor" stroke-width="0.7" opacity="0.65" />
+            <path d="M16 16 Q26 10 30 22 Q18 26 16 16 Z" fill="currentColor" opacity="0.32" />
+            <circle cx="16" cy="16" r="2.2" fill="currentColor" />
+          </svg>
+          <svg class="folio-corner folio-corner--br" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M6 56 Q6 6 56 6" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <path d="M12 52 Q12 12 52 12" fill="none" stroke="currentColor" stroke-width="0.7" opacity="0.65" />
+            <path d="M16 16 Q26 10 30 22 Q18 26 16 16 Z" fill="currentColor" opacity="0.32" />
+            <circle cx="16" cy="16" r="2.2" fill="currentColor" />
+          </svg>
+
+          <!-- Subtle Top Lotus Emblem -->
+          <div class="folio-emblem" aria-hidden="true">
+            <svg viewBox="0 0 110 50" class="folio-lotus-svg" focusable="false">
+              <g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M55 38 C45 28, 45 14, 55 6 C65 14, 65 28, 55 38 Z" fill="currentColor" fill-opacity="0.14" />
+                <path d="M55 38 C40 32, 31 21, 30 10 C42 14, 50 24, 55 38 Z" fill="currentColor" fill-opacity="0.10" />
+                <path d="M55 38 C70 32, 79 21, 80 10 C68 14, 60 24, 55 38 Z" fill="currentColor" fill-opacity="0.10" />
+                <path d="M55 38 C36 39, 22 33, 14 24 C28 22, 42 28, 55 38 Z" />
+                <path d="M55 38 C74 39, 88 33, 96 24 C82 22, 68 28, 55 38 Z" />
+                <path d="M24 44 Q55 50 86 44" stroke-width="0.9" opacity="0.65" />
+                <circle cx="55" cy="44" r="2" fill="currentColor" stroke="none" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- Optional Invocation Badge (hidden if empty) -->
+          <p class="folio-invocation" id="folio-invocation" hidden></p>
+
+          <!-- Personalized Guest Line if ?to= was provided -->
+          <p class="folio-guest-line" id="folio-guest-line" hidden></p>
+
+          <!-- Invite Sentence -->
+          <p class="folio-invite-sentence" id="folio-invite-sentence"></p>
+
+          <!-- Couple Centerpiece (Bride first) -->
+          <div class="folio-couple">
+            <div class="folio-person">
+              <h1 class="folio-name shimmer-text" id="folio-bride-name"></h1>
+              <p class="folio-qual" id="folio-bride-qual"></p>
+            </div>
+            <div class="folio-weds-wrap">
+              <span class="folio-weds-rule" aria-hidden="true"></span>
+              <span class="folio-weds" id="folio-connector"></span>
+              <span class="folio-weds-rule" aria-hidden="true"></span>
+            </div>
+            <div class="folio-person">
+              <h2 class="folio-name shimmer-text" id="folio-groom-name"></h2>
+              <p class="folio-qual" id="folio-groom-qual"></p>
+            </div>
+          </div>
+
+          <!-- Self-drawing Botanical Vine Divider -->
+          <div class="vine-divider" data-vine-reveal aria-hidden="true">
+            <svg viewBox="0 0 360 32" class="vine-svg" focusable="false">
+              <path class="vine-path" d="M8 16 C56 4, 96 28, 148 16 C164 12, 172 16, 180 16 C188 16, 196 12, 212 16 C264 28, 304 4, 352 16" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+              <g class="vine-accents" fill="currentColor">
+                <path d="M90 15 Q96 6 106 10 Q98 16 90 15 Z" opacity="0.65" />
+                <path d="M270 15 Q264 6 254 10 Q262 16 270 15 Z" opacity="0.65" />
+                <path d="M180 7 L186 16 L180 25 L174 16 Z" opacity="0.9" />
+                <circle cx="144" cy="16" r="2" opacity="0.6" />
+                <circle cx="216" cy="16" r="2" opacity="0.6" />
+                <circle cx="48" cy="14" r="1.6" opacity="0.45" />
+                <circle cx="312" cy="14" r="1.6" opacity="0.45" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- Two Equal-Height Parent Panels -->
+          <div class="parents-grid">
+            <div class="parent-panel">
+              <p class="parent-heading" id="bride-parents-heading"></p>
+              <p class="parent-relation" id="bride-parents-relation"></p>
+              <p class="parent-names">
+                <span class="person-nowrap" id="bride-parent-1"></span>
+                <span class="person-nowrap" id="bride-parent-2"></span>
+              </p>
+            </div>
+
+            <div class="parents-divider" aria-hidden="true">
+              <span class="pd-line"></span>
+              <span class="pd-diamond"></span>
+              <span class="pd-line"></span>
+            </div>
+
+            <div class="parent-panel">
+              <p class="parent-heading" id="groom-parents-heading"></p>
+              <p class="parent-relation" id="groom-parents-relation"></p>
+              <p class="parent-names">
+                <span class="person-nowrap" id="groom-parent-1"></span>
+                <span class="person-nowrap" id="groom-parent-2"></span>
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 2 — Live Countdown (IST)
+         ================================================================== -->
+    <section id="section-countdown" class="section section-countdown">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow" id="countdown-sub"></p>
+          <h2 class="section-title" id="countdown-heading"></h2>
+        </div>
+
+        <div id="countdown-grid" class="countdown-grid reveal" aria-live="off">
+          <div class="count-tile">
+            <span class="count-value" id="cd-days">00</span>
+            <span class="count-label" id="cd-label-days"></span>
+          </div>
+          <div class="count-tile">
+            <span class="count-value" id="cd-hours">00</span>
+            <span class="count-label" id="cd-label-hours"></span>
+          </div>
+          <div class="count-tile">
+            <span class="count-value" id="cd-minutes">00</span>
+            <span class="count-label" id="cd-label-minutes"></span>
+          </div>
+          <div class="count-tile">
+            <span class="count-value" id="cd-seconds">00</span>
+            <span class="count-label" id="cd-label-seconds"></span>
+          </div>
+        </div>
+
+        <!-- Warm state panel for "Celebrating Today" or "Thank You" -->
+        <div id="countdown-state" class="countdown-state reveal" hidden>
+          <h3 class="countdown-state-title shimmer-text" id="countdown-state-title"></h3>
+          <p class="countdown-state-body" id="countdown-state-body"></p>
+        </div>
+
+        <p class="countdown-quote reveal" id="countdown-quote"></p>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 3 — When & Where (3 Equal-Height Cards)
+         ================================================================== -->
+    <section id="section-schedule" class="section section-schedule">
+      <div class="container">
+        <div class="vine-divider vine-divider--light" data-vine-reveal aria-hidden="true">
+          <svg viewBox="0 0 360 32" class="vine-svg" focusable="false">
+            <path class="vine-path" d="M8 16 C56 28, 96 4, 148 16 C164 20, 172 16, 180 16 C188 16, 196 20, 212 16 C264 4, 304 28, 352 16" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            <g class="vine-accents" fill="currentColor">
+              <path d="M180 8 C175 13, 175 19, 180 24 C185 19, 185 13, 180 8 Z" />
+              <circle cx="118" cy="12" r="2.2" opacity="0.6" />
+              <circle cx="242" cy="12" r="2.2" opacity="0.6" />
+              <circle cx="62" cy="19" r="1.6" opacity="0.45" />
+              <circle cx="298" cy="19" r="1.6" opacity="0.45" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="section-head reveal">
+          <p class="section-eyebrow" id="when-where-eyebrow"></p>
+          <h2 class="section-title" id="when-where-heading"></h2>
+        </div>
+
+        <div class="schedule-grid">
+          <!-- Card 1: Date -->
+          <article class="info-card reveal" data-tilt-card>
+            <div class="card-sheen" aria-hidden="true"></div>
+            <div class="info-icon-wrap" aria-hidden="true">
+              <svg class="info-icon" viewBox="0 0 48 48" focusable="false">
+                <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="8" y="12" width="32" height="28" rx="6" />
+                  <path d="M16 8v7M32 8v7M8 21h32" />
+                  <path d="M24 27c2 2.4 4.5 3.6 4.5 5.8a2.6 2.6 0 0 1-4.5 1.8 2.6 2.6 0 0 1-4.5-1.8c0-2.2 2.5-3.4 4.5-5.8Z" fill="currentColor" fill-opacity="0.22" />
+                </g>
+              </svg>
+            </div>
+            <p class="info-label" id="card-date-label"></p>
+            <p class="info-primary" id="card-date-primary"></p>
+            <h3 class="info-highlight" id="card-date-highlight"></h3>
+            <p class="info-meta" id="card-date-detail"></p>
+          </article>
+
+          <!-- Card 2: Muhurtham -->
+          <article class="info-card reveal" data-tilt-card>
+            <div class="card-sheen" aria-hidden="true"></div>
+            <div class="info-icon-wrap" aria-hidden="true">
+              <svg class="info-icon" viewBox="0 0 48 48" focusable="false">
+                <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Traditional temple gopuram silhouette -->
+                  <path d="M24 6v4M19 13h10l2 6H17l2-6ZM15 19h18l2 7H13l2-7ZM11 26h26l2 12H9l2-12Z" />
+                  <path d="M20 38v-6a4 4 0 0 1 8 0v6" />
+                  <path d="M7 38h34" />
+                  <circle cx="24" cy="10" r="1.4" fill="currentColor" stroke="none" />
+                </g>
+              </svg>
+            </div>
+            <p class="info-label" id="card-muh-label"></p>
+            <h3 class="info-highlight info-highlight--time" id="card-muh-time"></h3>
+            <p class="info-venue-name" id="card-muh-venue"></p>
+            <p class="info-meta" id="card-muh-address"></p>
+          </article>
+
+          <!-- Card 3: Reception & Lunch -->
+          <article class="info-card reveal" data-tilt-card>
+            <div class="card-sheen" aria-hidden="true"></div>
+            <div class="info-icon-wrap" aria-hidden="true">
+              <svg class="info-icon" viewBox="0 0 48 48" focusable="false">
+                <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Temple garden floral arch -->
+                  <path d="M10 39V22c0-7.7 6.3-14 14-14s14 6.3 14 14v17" />
+                  <path d="M15 39V23a9 9 0 0 1 18 0v16" opacity="0.55" />
+                  <path d="M7 39h34" />
+                  <path d="M24 14c2.4 2.8 4.4 4.8 0 8.5-4.4-3.7-2.4-5.7 0-8.5Z" fill="currentColor" fill-opacity="0.22" />
+                  <circle cx="13" cy="14" r="1.8" fill="currentColor" stroke="none" opacity="0.7" />
+                  <circle cx="35" cy="14" r="1.8" fill="currentColor" stroke="none" opacity="0.7" />
+                </g>
+              </svg>
+            </div>
+            <p class="info-label" id="card-rec-label"></p>
+            <h3 class="info-highlight info-highlight--time" id="card-rec-time"></h3>
+            <p class="info-venue-name" id="card-rec-venue"></p>
+            <p class="info-meta" id="card-rec-address"></p>
+            <p class="info-badge" id="card-rec-lunch"></p>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <a href="#section-location" class="btn-primary btn-magnetic">
+            <span class="btn-glow" aria-hidden="true"></span>
+            <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21s7-5.9 7-11a7 7 0 1 0-14 0c0 5.1 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7" />
+            </svg>
+            <span class="btn-label" id="schedule-directions-label"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 4 — Minimal Pull Quote
+         ================================================================== -->
+    <section id="section-quote" class="section section-quote">
+      <div class="container container--narrow reveal">
+        <div class="quote-frame">
+          <div class="quote-rule" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 18" focusable="false">
+              <path d="M14 15 C9 11, 9 5, 14 2 C19 5, 19 11, 14 15 Z" fill="currentColor" />
+              <path d="M14 15 C7 13, 3 9, 2 5 C8 7, 11 10, 14 15 Z" fill="currentColor" opacity="0.6" />
+              <path d="M14 15 C21 13, 25 9, 26 5 C20 7, 17 10, 14 15 Z" fill="currentColor" opacity="0.6" />
+            </svg>
+            <span></span>
+          </div>
+          <blockquote class="pull-quote shimmer-text" id="pull-quote"></blockquote>
+          <p class="pull-quote-attr" id="pull-quote-attr"></p>
+          <div class="quote-rule" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 28 18" focusable="false">
+              <path d="M14 15 C9 11, 9 5, 14 2 C19 5, 19 11, 14 15 Z" fill="currentColor" />
+              <path d="M14 15 C7 13, 3 9, 2 5 C8 7, 11 10, 14 15 Z" fill="currentColor" opacity="0.6" />
+              <path d="M14 15 C21 13, 25 9, 26 5 C20 7, 17 10, 14 15 Z" fill="currentColor" opacity="0.6" />
+            </svg>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 5 — Location & Map (Two Venues, Tabs + Lazy Iframes)
+         ================================================================== -->
+    <section id="section-location" class="section section-location">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow" id="location-eyebrow"></p>
+          <h2 class="section-title" id="location-heading"></h2>
+        </div>
+
+        <!-- Two-venue tab selector -->
+        <div class="venue-tabs reveal" role="tablist" id="venue-tabs"></div>
+
+        <!-- Two-venue panels container (populated dynamically from window.INVITE.venues) -->
+        <div class="venue-panels reveal" id="venue-panels"></div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 6 — Actions (Get Directions + Share Invitation)
+         ================================================================== -->
+    <section id="section-actions" class="section section-actions">
+      <div class="container container--narrow">
+        <div class="actions-card reveal" data-tilt-card>
+          <div class="card-sheen" aria-hidden="true"></div>
+          <h2 class="actions-heading" id="actions-heading"></h2>
+          <p class="actions-sub" id="actions-sub"></p>
+          <div class="actions-row">
+            <a id="action-directions-btn" href="#section-location" target="_blank" rel="noopener noreferrer" class="btn-primary btn-magnetic">
+              <span class="btn-glow" aria-hidden="true"></span>
+              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21s7-5.9 7-11a7 7 0 1 0-14 0c0 5.1 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.7" />
+                <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7" />
+              </svg>
+              <span class="btn-label" id="action-directions-label"></span>
+            </a>
+
+            <button type="button" id="action-share-btn" class="btn-secondary btn-magnetic">
+              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="18" cy="5.5" r="2.8" fill="none" stroke="currentColor" stroke-width="1.7" />
+                <circle cx="6" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.7" />
+                <circle cx="18" cy="18.5" r="2.8" fill="none" stroke="currentColor" stroke-width="1.7" />
+                <path d="m8.5 10.6 7-3.7M8.5 13.4l7 3.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+              <span class="btn-label" id="action-share-label"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 7 — Interactive Footer & Raised Celebration Medallion
+         ================================================================== -->
+    <footer id="section-footer" class="section-footer">
+      <div class="container container--narrow">
+        <div class="vine-divider vine-divider--light" data-vine-reveal aria-hidden="true">
+          <svg viewBox="0 0 360 32" class="vine-svg" focusable="false">
+            <path class="vine-path" d="M24 16 C82 6, 128 26, 180 16 C232 6, 278 26, 336 16" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+            <g class="vine-accents" fill="currentColor">
+              <circle cx="180" cy="16" r="3" />
+              <circle cx="102" cy="14" r="1.8" opacity="0.55" />
+              <circle cx="258" cy="18" r="1.8" opacity="0.55" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- Tactile Raised E ∞ V Medallion Button (instant celebration burst on single tap) -->
+        <div class="medallion-wrap reveal">
+          <button type="button" id="crest-medallion" class="crest-medallion">
+            <span class="medallion-halo" aria-hidden="true"></span>
+            <span class="medallion-halo medallion-halo--outer" aria-hidden="true"></span>
+            <svg class="medallion-wreath" viewBox="0 0 140 140" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.1">
+                <circle cx="70" cy="70" r="64" opacity="0.45" />
+                <circle cx="70" cy="70" r="57" stroke-dasharray="2 5" opacity="0.65" />
+                <path d="M70 8 L74 16 L70 14 L66 16 Z" fill="currentColor" stroke="none" />
+                <path d="M70 132 L74 124 L70 126 L66 124 Z" fill="currentColor" stroke="none" />
+                <path d="M8 70 L16 66 L14 70 L16 74 Z" fill="currentColor" stroke="none" />
+                <path d="M132 70 L124 66 L126 70 L124 74 Z" fill="currentColor" stroke="none" />
+              </g>
+            </svg>
+            <span class="medallion-face">
+              <span class="medallion-sheen" aria-hidden="true"></span>
+              <span class="medallion-monogram" id="footer-monogram"></span>
+            </span>
+          </button>
+        </div>
+
+        <p class="footer-hashtag reveal" id="footer-hashtag"></p>
+
+        <div class="compliments-box reveal">
+          <p class="compliments-heading" id="compliments-heading"></p>
+          <p class="compliments-line" id="compliments-line"></p>
+        </div>
+
+        <p class="footer-closing reveal" id="footer-closing"></p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/invite.config.js"></script>
+  <script src="js/config-apply.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/invitation.js"></script>
+</body>
+</html>

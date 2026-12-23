@@ -1,0 +1,474 @@
+/* ============================================================================
+   COVER PAGE — Lotus Bloom Loader & Scalloped Temple-Garden Arch Gate
+   ============================================================================ */
+
+/* Blooming Lotus Loader (< 1.5s, skippable) */
+.lotus-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 220;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(21, 99, 75, 0.55) 0%, var(--emerald-deep) 56%, var(--emerald-night) 100%);
+  cursor: pointer;
+  opacity: 1;
+  transition: opacity 0.45s var(--ease-silk), visibility 0s linear 0.45s;
+}
+
+.lotus-loader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loader-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.loader-lotus-svg {
+  width: min(56vw, 220px);
+  height: auto;
+  overflow: visible;
+}
+
+.loader-halo {
+  transform-origin: 110px 110px;
+  animation: slowSpin 16s linear infinite;
+}
+
+.loader-ring {
+  stroke-dasharray: 428;
+  stroke-dashoffset: 428;
+  transform-origin: 110px 110px;
+  transform: rotate(-90deg);
+  animation: drawRing 0.9s var(--ease-silk) forwards;
+}
+
+.petal {
+  fill: rgba(242, 201, 196, 0.14);
+  stroke: url(#roseStroke);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  transform-origin: 110px 132px;
+  opacity: 0;
+}
+
+.p-center {
+  animation: bloomCenter 0.72s var(--ease-silk) 0.12s forwards;
+}
+
+.p-left-1 {
+  animation: bloomLeft1 0.75s var(--ease-silk) 0.22s forwards;
+}
+
+.p-right-1 {
+  animation: bloomRight1 0.75s var(--ease-silk) 0.22s forwards;
+}
+
+.p-left-2 {
+  animation: bloomLeft2 0.78s var(--ease-silk) 0.34s forwards;
+}
+
+.p-right-2 {
+  animation: bloomRight2 0.78s var(--ease-silk) 0.34s forwards;
+}
+
+.lotus-base {
+  stroke-dasharray: 90;
+  stroke-dashoffset: 90;
+  animation: drawRing 0.6s var(--ease-silk) 0.3s forwards;
+}
+
+.lotus-dot {
+  opacity: 0;
+  animation: fadeInSimple 0.4s ease 0.52s forwards;
+}
+
+.loader-monogram {
+  margin-top: -12px;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 5vw, 1.75rem);
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  color: var(--ivory-warm);
+  opacity: 0;
+  transform: translateY(8px);
+  animation: riseIn 0.55s var(--ease-silk) 0.35s forwards;
+}
+
+.loader-hint {
+  margin: 4px 0 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rose-gold-light);
+  opacity: 0;
+  animation: fadeInSimple 0.5s ease 0.55s forwards;
+}
+
+@keyframes slowSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes drawRing {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes bloomCenter {
+  from { opacity: 0; transform: scale(0.35); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes bloomLeft1 {
+  from { opacity: 0; transform: rotate(22deg) scale(0.42); }
+  to   { opacity: 1; transform: rotate(0deg) scale(1); }
+}
+
+@keyframes bloomRight1 {
+  from { opacity: 0; transform: rotate(-22deg) scale(0.42); }
+  to   { opacity: 1; transform: rotate(0deg) scale(1); }
+}
+
+@keyframes bloomLeft2 {
+  from { opacity: 0; transform: rotate(34deg) scale(0.36); }
+  to   { opacity: 1; transform: rotate(0deg) scale(1); }
+}
+
+@keyframes bloomRight2 {
+  from { opacity: 0; transform: rotate(-34deg) scale(0.36); }
+  to   { opacity: 1; transform: rotate(0deg) scale(1); }
+}
+
+@keyframes fadeInSimple {
+  to { opacity: 0.75; }
+}
+
+@keyframes riseIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cover Layout */
+.cover-shell {
+  position: relative;
+  z-index: 5;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(68px, env(safe-area-inset-top) + 52px) 16px max(34px, env(safe-area-inset-bottom) + 18px);
+}
+
+.arch-stage {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  display: flex;
+  justify-content: center;
+  perspective: 1100px;
+}
+
+.arch-halo {
+  position: absolute;
+  inset: -14px -10px;
+  border-radius: 260px 260px 30px 30px;
+  background: radial-gradient(circle at 50% 24%, rgba(242, 201, 196, 0.28) 0%, rgba(197, 143, 126, 0.14) 44%, transparent 74%);
+  filter: blur(22px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Scalloped Temple-Garden Arch Card */
+.cover-arch {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 58px 24px 36px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(242, 201, 196, 0.34) 0%, transparent 48%),
+    linear-gradient(180deg, #FFFBF5 0%, var(--ivory) 55%, #FBF0EE 100%);
+  color: var(--ink-light);
+  border-radius: 220px 220px 26px 26px;
+  border: 1px solid rgba(197, 143, 126, 0.55);
+  box-shadow: var(--shadow-card), var(--shadow-ivory-inset);
+  overflow: visible;
+  text-align: center;
+  transition: transform 0.25s ease-out;
+}
+
+.arch-frame-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+/* Apex Rose-Gold Seal Emblem */
+.cover-apex-seal {
+  position: absolute;
+  top: -36px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 35% 30%, #1B7257 0%, var(--emerald) 55%, var(--emerald-deep) 100%);
+  border: 2px solid var(--rose-gold-light);
+  box-shadow:
+    0 12px 26px rgba(4, 18, 13, 0.42),
+    0 0 0 5px rgba(255, 248, 238, 0.92),
+    0 0 0 6.5px rgba(197, 143, 126, 0.65);
+  z-index: 5;
+  color: var(--rose-gold-light);
+}
+
+.apex-lotus-ring {
+  position: absolute;
+  inset: 3px;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+}
+
+.apex-monogram {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ivory);
+  white-space: nowrap;
+}
+
+.cover-inner {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cover-invocation {
+  margin: 0 0 10px;
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(142, 90, 75, 0.34);
+  background: rgba(242, 201, 196, 0.25);
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--emerald);
+}
+
+.cover-kicker {
+  margin: 12px 0 0;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--rose-gold-deep);
+}
+
+html[lang="ta"] .cover-kicker {
+  letter-spacing: 0.06em;
+  font-size: 0.92rem;
+  text-transform: none;
+}
+
+.mini-floral-rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 68%;
+  margin: 14px auto 16px;
+  color: var(--rose-gold);
+}
+
+.rule-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--rose-gold), transparent);
+}
+
+.rule-lotus {
+  width: 34px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* Personalized Guest Greeting (?to=GuestName) */
+.cover-guest {
+  margin: 0 0 14px;
+  padding: 6px 16px;
+  max-width: 84%;
+  border-radius: 18px;
+  background: rgba(15, 77, 58, 0.07);
+  border: 1px solid rgba(15, 77, 58, 0.16);
+}
+
+.cover-guest-text {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--emerald);
+  word-break: break-word;
+  text-wrap: balance;
+}
+
+html[lang="ta"] .cover-guest-text {
+  font-style: normal;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+/* Couple Display Lockup */
+.cover-couple {
+  margin: 2px 0 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: 100%;
+  --shimmer-base: #0F4D3A;
+  --shimmer-peak: #C58F7E;
+  --shimmer-mid: #E2B5A7;
+}
+
+.couple-name {
+  display: block;
+  font-family: var(--font-script);
+  font-size: clamp(2.55rem, 11vw, 3.85rem);
+  font-weight: 400;
+  line-height: 1.12;
+  padding: 2px 6px 4px;
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+html[lang="ta"] .couple-name {
+  font-family: var(--font-tamil);
+  font-size: clamp(1.42rem, 5.8vw, 1.95rem);
+  font-weight: 700;
+  line-height: 1.38;
+  white-space: normal;
+}
+
+.couple-weds {
+  display: inline-block;
+  margin: 2px 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--rose-gold-deep);
+}
+
+html[lang="ta"] .couple-weds {
+  font-style: normal;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+}
+
+/* Single-line Ribbon Guaranteed Down to 360px */
+.cover-ribbon-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 4px 0 26px;
+}
+
+.cover-ribbon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(197, 143, 126, 0.58);
+  background: linear-gradient(90deg, rgba(242, 201, 196, 0.24) 0%, rgba(255, 248, 238, 0.92) 50%, rgba(242, 201, 196, 0.24) 100%);
+  font-family: var(--font-body);
+  font-size: clamp(0.72rem, 3.2vw, 0.86rem);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--emerald);
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+html[lang="ta"] .cover-ribbon {
+  font-size: clamp(0.68rem, 2.8vw, 0.82rem);
+  letter-spacing: 0.02em;
+  text-transform: none;
+  padding: 8px 14px;
+}
+
+.cover-cta-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.cover-footer-ornament {
+  width: 112px;
+  height: 24px;
+  margin-top: 22px;
+  color: var(--rose-gold);
+}
+
+/* Extra fine-tuning for 360px screens */
+@media (max-width: 400px) {
+  .cover-arch {
+    padding: 54px 16px 30px;
+    border-radius: 180px 180px 22px 22px;
+  }
+
+  .couple-name {
+    font-size: clamp(2.15rem, 11.2vw, 2.75rem);
+  }
+
+  .cover-ribbon {
+    padding: 7px 12px;
+    letter-spacing: 0.08em;
+  }
+
+  .btn-primary {
+    padding: 12px 22px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .cover-arch {
+    padding: 68px 40px 42px;
+  }
+
+  .cover-apex-seal {
+    width: 92px;
+    height: 92px;
+    top: -42px;
+  }
+
+  .apex-monogram {
+    font-size: 1.05rem;
+  }
+}
