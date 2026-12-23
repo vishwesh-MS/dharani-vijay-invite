@@ -1,6 +1,6 @@
 # Dharani & Vijay — Wedding Invitation (Bride's Side)
 
-Bespoke, mobile-first digital wedding invitation website crafted in a **Rose-Gold Temple Garden** theme (deep emerald, blush, rose-gold, and warm ivory) with jasmine, lotus, and rose motifs. Built as a pure static site (HTML + CSS + vanilla JS) ready to host free on **Vercel**.
+Bespoke, mobile-first digital wedding invitation website crafted in a **Baby Pink & Peach Blossom** light theme (baby pink, soft peach, warm cream, rose-peach gold, and deep rosewood typography) with jasmine, lotus, and rose motifs. Built as a pure static site (HTML + CSS + vanilla JS) ready to host free on **Vercel**.
 
 ## Event Highlights
 - **Couple:** E. Elakkiyadharani, B.Com., MBA., weds V. Vijay Krishna, B.Tech.

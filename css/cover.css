@@ -1,5 +1,5 @@
 /* ============================================================================
-   COVER PAGE — Lotus Bloom Loader & Scalloped Temple-Garden Arch Gate
+   COVER PAGE — Baby Pink & Peach Lotus Bloom Loader & Scalloped Arch Gate
    ============================================================================ */
 
 /* Blooming Lotus Loader (< 1.5s, skippable) */
@@ -10,7 +10,7 @@
   display: grid;
   place-items: center;
   background:
-    radial-gradient(circle at 50% 48%, rgba(21, 99, 75, 0.55) 0%, var(--emerald-deep) 56%, var(--emerald-night) 100%);
+    radial-gradient(circle at 50% 44%, #FFFBF8 0%, #FCE1E6 56%, #FDE8DC 100%);
   cursor: pointer;
   opacity: 1;
   transition: opacity 0.45s var(--ease-silk), visibility 0s linear 0.45s;
@@ -50,9 +50,9 @@
 }
 
 .petal {
-  fill: rgba(242, 201, 196, 0.14);
+  fill: rgba(250, 204, 214, 0.36);
   stroke: url(#roseStroke);
-  stroke-width: 1.5;
+  stroke-width: 1.6;
   stroke-linejoin: round;
   transform-origin: 110px 132px;
   opacity: 0;
@@ -86,16 +86,17 @@
 
 .lotus-dot {
   opacity: 0;
+  fill: #9C5442;
   animation: fadeInSimple 0.4s ease 0.52s forwards;
 }
 
 .loader-monogram {
   margin-top: -12px;
   font-family: var(--font-display);
-  font-size: clamp(1.35rem, 5vw, 1.75rem);
-  font-weight: 500;
-  letter-spacing: 0.26em;
-  color: var(--ivory-warm);
+  font-size: clamp(1.45rem, 5vw, 1.85rem);
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  color: var(--emerald);
   opacity: 0;
   transform: translateY(8px);
   animation: riseIn 0.55s var(--ease-silk) 0.35s forwards;
@@ -103,10 +104,11 @@
 
 .loader-hint {
   margin: 4px 0 0;
-  font-size: 0.72rem;
-  letter-spacing: 0.2em;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--rose-gold-light);
+  color: var(--rose-gold-deep);
   opacity: 0;
   animation: fadeInSimple 0.5s ease 0.55s forwards;
 }
@@ -149,7 +151,7 @@
 }
 
 @keyframes fadeInSimple {
-  to { opacity: 0.75; }
+  to { opacity: 0.85; }
 }
 
 @keyframes riseIn {
@@ -170,7 +172,7 @@
 .arch-stage {
   position: relative;
   width: 100%;
-  max-width: 470px;
+  max-width: 486px;
   display: flex;
   justify-content: center;
   perspective: 1100px;
@@ -178,26 +180,27 @@
 
 .arch-halo {
   position: absolute;
-  inset: -14px -10px;
+  inset: -16px -12px;
   border-radius: 260px 260px 30px 30px;
-  background: radial-gradient(circle at 50% 24%, rgba(242, 201, 196, 0.28) 0%, rgba(197, 143, 126, 0.14) 44%, transparent 74%);
+  background: radial-gradient(circle at 50% 24%, rgba(250, 198, 210, 0.55) 0%, rgba(248, 210, 188, 0.36) 44%, transparent 74%);
   filter: blur(22px);
   pointer-events: none;
   z-index: 0;
 }
 
-/* Scalloped Temple-Garden Arch Card */
+/* Scalloped Arch Card on Pure Luminous Cream */
 .cover-arch {
   position: relative;
   z-index: 1;
   width: 100%;
   padding: 58px 24px 36px;
   background:
-    radial-gradient(circle at 50% 0%, rgba(242, 201, 196, 0.34) 0%, transparent 48%),
-    linear-gradient(180deg, #FFFBF5 0%, var(--ivory) 55%, #FBF0EE 100%);
+    radial-gradient(circle at 50% 0%, rgba(250, 214, 222, 0.42) 0%, transparent 46%),
+    radial-gradient(circle at 50% 100%, rgba(255, 224, 206, 0.35) 0%, transparent 42%),
+    linear-gradient(180deg, #FFFFFF 0%, var(--ivory) 55%, #FFF4F0 100%);
   color: var(--ink-light);
   border-radius: 220px 220px 26px 26px;
-  border: 1px solid rgba(197, 143, 126, 0.55);
+  border: 1px solid rgba(212, 138, 120, 0.58);
   box-shadow: var(--shadow-card), var(--shadow-ivory-inset);
   overflow: visible;
   text-align: center;
@@ -214,7 +217,7 @@
   border-radius: inherit;
 }
 
-/* Apex Rose-Gold Seal Emblem */
+/* Apex Rosewood & Blush Seal Emblem */
 .cover-apex-seal {
   position: absolute;
   top: -36px;
@@ -226,14 +229,14 @@
   display: grid;
   place-items: center;
   background:
-    radial-gradient(circle at 35% 30%, #1B7257 0%, var(--emerald) 55%, var(--emerald-deep) 100%);
-  border: 2px solid var(--rose-gold-light);
+    radial-gradient(circle at 32% 28%, #A24A5C 0%, var(--emerald) 58%, #5F2432 100%);
+  border: 2px solid #F7D9CE;
   box-shadow:
-    0 12px 26px rgba(4, 18, 13, 0.42),
-    0 0 0 5px rgba(255, 248, 238, 0.92),
-    0 0 0 6.5px rgba(197, 143, 126, 0.65);
+    0 12px 24px rgba(123, 52, 67, 0.26),
+    0 0 0 5px rgba(255, 253, 251, 0.96),
+    0 0 0 6.5px rgba(212, 138, 120, 0.65);
   z-index: 5;
-  color: var(--rose-gold-light);
+  color: #FBE4DC;
 }
 
 .apex-lotus-ring {
@@ -247,10 +250,10 @@
   position: relative;
   z-index: 1;
   font-family: var(--font-display);
-  font-size: 0.96rem;
+  font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--ivory);
+  color: #FFF9F6;
   white-space: nowrap;
 }
 
@@ -267,28 +270,28 @@
   display: inline-block;
   padding: 4px 14px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(142, 90, 75, 0.34);
-  background: rgba(242, 201, 196, 0.25);
+  border: 1px solid rgba(212, 138, 120, 0.45);
+  background: rgba(250, 220, 226, 0.42);
   font-family: var(--font-display);
-  font-size: 0.88rem;
+  font-size: 0.92rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   color: var(--emerald);
 }
 
 .cover-kicker {
   margin: 12px 0 0;
   font-family: var(--font-body);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 500;
-  letter-spacing: 0.26em;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--rose-gold-deep);
 }
 
 html[lang="ta"] .cover-kicker {
-  letter-spacing: 0.06em;
-  font-size: 0.92rem;
+  letter-spacing: 0.05em;
+  font-size: 0.94rem;
   text-transform: none;
 }
 
@@ -316,18 +319,18 @@ html[lang="ta"] .cover-kicker {
 
 /* Personalized Guest Greeting (?to=GuestName) */
 .cover-guest {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
   padding: 6px 16px;
   max-width: 84%;
   border-radius: 18px;
-  background: rgba(15, 77, 58, 0.07);
-  border: 1px solid rgba(15, 77, 58, 0.16);
+  background: rgba(250, 220, 226, 0.36);
+  border: 1px solid rgba(212, 138, 120, 0.38);
 }
 
 .cover-guest-text {
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 1.08rem;
+  font-size: 1.12rem;
   font-weight: 600;
   color: var(--emerald);
   word-break: break-word;
@@ -340,35 +343,39 @@ html[lang="ta"] .cover-guest-text {
   line-height: 1.45;
 }
 
-/* Couple Display Lockup */
+/* Couple Display Lockup — Legible & Elegant Playfair Display */
 .cover-couple {
-  margin: 2px 0 18px;
+  margin: 2px 0 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
+  gap: 4px;
   width: 100%;
-  --shimmer-base: #0F4D3A;
-  --shimmer-peak: #C58F7E;
-  --shimmer-mid: #E2B5A7;
+  --shimmer-base: #7B3443;
+  --shimmer-peak: #C96F66;
+  --shimmer-mid: #E5A08B;
 }
 
 .couple-name {
   display: block;
   font-family: var(--font-script);
-  font-size: clamp(2.55rem, 11vw, 3.85rem);
-  font-weight: 400;
-  line-height: 1.12;
-  padding: 2px 6px 4px;
+  font-size: clamp(1.95rem, 8.2vw, 2.75rem);
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: -0.01em;
+  line-height: 1.18;
+  padding: 2px 6px 3px;
   max-width: 100%;
   white-space: nowrap;
 }
 
 html[lang="ta"] .couple-name {
   font-family: var(--font-tamil);
-  font-size: clamp(1.42rem, 5.8vw, 1.95rem);
+  font-size: clamp(1.38rem, 5.5vw, 1.9rem);
   font-weight: 700;
+  font-style: normal;
   line-height: 1.38;
+  letter-spacing: 0;
   white-space: normal;
 }
 
@@ -377,8 +384,8 @@ html[lang="ta"] .couple-name {
   margin: 2px 0;
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 1.25rem;
-  font-weight: 500;
+  font-size: 1.28rem;
+  font-weight: 600;
   letter-spacing: 0.14em;
   color: var(--rose-gold-deep);
 }
@@ -386,7 +393,7 @@ html[lang="ta"] .couple-name {
 html[lang="ta"] .couple-weds {
   font-style: normal;
   font-size: 0.95rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
 }
 
 /* Single-line Ribbon Guaranteed Down to 360px */
@@ -403,8 +410,8 @@ html[lang="ta"] .couple-weds {
   justify-content: center;
   padding: 8px 18px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(197, 143, 126, 0.58);
-  background: linear-gradient(90deg, rgba(242, 201, 196, 0.24) 0%, rgba(255, 248, 238, 0.92) 50%, rgba(242, 201, 196, 0.24) 100%);
+  border: 1px solid rgba(212, 138, 120, 0.58);
+  background: linear-gradient(90deg, rgba(250, 220, 226, 0.48) 0%, #FFFDFB 50%, rgba(253, 226, 208, 0.52) 100%);
   font-family: var(--font-body);
   font-size: clamp(0.72rem, 3.2vw, 0.86rem);
   font-weight: 500;
@@ -443,7 +450,7 @@ html[lang="ta"] .cover-ribbon {
   }
 
   .couple-name {
-    font-size: clamp(2.15rem, 11.2vw, 2.75rem);
+    font-size: clamp(1.65rem, 8.2vw, 2.15rem);
   }
 
   .cover-ribbon {
@@ -453,7 +460,7 @@ html[lang="ta"] .cover-ribbon {
 
   .btn-primary {
     padding: 12px 22px;
-    font-size: 0.85rem;
+    font-size: 0.84rem;
   }
 }
 
@@ -469,6 +476,6 @@ html[lang="ta"] .cover-ribbon {
   }
 
   .apex-monogram {
-    font-size: 1.05rem;
+    font-size: 1.08rem;
   }
 }

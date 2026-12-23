@@ -1,5 +1,6 @@
 /* ============================================================================
    SHARED COMPONENTS, ATMOSPHERE, MOTION & PRINT STYLESHEET
+   Baby Pink & Peach Blossom Light Theme
    ============================================================================ */
 
 /* Ambient Drifting Petals Canvas */
@@ -12,7 +13,7 @@
   pointer-events: none;
 }
 
-/* Desktop Smooth Lagging Radial Glow Aura */
+/* Desktop Smooth Lagging Sunlit Peach-Pink Glow Aura */
 .pointer-aura {
   position: fixed;
   top: 0;
@@ -22,7 +23,7 @@
   border-radius: 50%;
   pointer-events: none;
   z-index: 1;
-  background: radial-gradient(circle, rgba(242, 201, 196, 0.16) 0%, rgba(197, 143, 126, 0.06) 40%, transparent 72%);
+  background: radial-gradient(circle, rgba(242, 165, 178, 0.22) 0%, rgba(244, 199, 176, 0.14) 42%, transparent 72%);
   transform: translate3d(-50%, -50%, 0);
   opacity: 0;
   transition: opacity 0.45s var(--ease-silk);
@@ -63,10 +64,10 @@
   position: fixed;
   width: clamp(140px, 24vw, 270px);
   height: auto;
-  color: var(--rose-gold-light);
+  color: #C47A78;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.72;
+  opacity: 0.48;
 }
 
 .botanical-corner--tl {
@@ -80,7 +81,7 @@
   transform: rotate(180deg);
 }
 
-/* Iris Gold Dissolve Overlay */
+/* Iris Peach-Gold Dissolve Overlay */
 .iris-overlay {
   position: fixed;
   inset: 0;
@@ -90,7 +91,7 @@
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
-  background: radial-gradient(circle at center, rgba(230, 194, 180, 0.25) 0%, var(--emerald-night) 58%, #041510 100%);
+  background: radial-gradient(circle at center, #FFF8F4 0%, #FCE1E6 52%, #F9D9CC 100%);
   transform: scale(1.18);
   transition: opacity 0.55s var(--ease-silk), transform 0.65s var(--ease-silk), visibility 0s linear 0.65s;
 }
@@ -122,13 +123,13 @@
   width: min(74vmin, 420px);
   height: min(74vmin, 420px);
   border-radius: 50%;
-  border: 2px solid var(--rose-gold-light);
+  border: 2px solid var(--rose-gold);
   box-shadow:
-    0 0 0 10px rgba(197, 143, 126, 0.14),
-    0 0 60px rgba(242, 201, 196, 0.36),
-    inset 0 0 50px rgba(197, 143, 126, 0.24);
+    0 0 0 12px rgba(212, 138, 120, 0.16),
+    0 0 56px rgba(247, 194, 204, 0.55),
+    inset 0 0 42px rgba(255, 246, 240, 0.6);
   transform: scale(0.76);
-  opacity: 0.9;
+  opacity: 0.92;
   transition: transform 0.65s var(--ease-silk), opacity 0.5s var(--ease-silk);
 }
 
@@ -146,26 +147,27 @@
   position: relative;
   display: grid;
   place-items: center;
-  color: var(--rose-gold-light);
+  color: var(--emerald);
 }
 
 .iris-lotus {
   width: 112px;
   height: 112px;
-  opacity: 0.9;
+  opacity: 0.88;
 }
 
 .iris-monogram {
   position: absolute;
   bottom: -24px;
   font-family: var(--font-display);
-  font-size: 1.05rem;
-  letter-spacing: 0.28em;
-  color: var(--ivory-warm);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  color: var(--emerald);
   white-space: nowrap;
 }
 
-/* Floating Utility Pills */
+/* Floating Frosted-Pearl Utility Pills */
 .floating-utils {
   position: fixed;
   top: max(14px, env(safe-area-inset-top));
@@ -194,24 +196,24 @@
   min-height: 38px;
   padding: 6px 14px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(230, 194, 180, 0.42);
+  border: 1px solid rgba(212, 138, 120, 0.55);
   background: var(--glass-pill);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  color: var(--ivory-warm);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--emerald);
   font-size: 0.82rem;
   font-weight: 500;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   text-decoration: none;
   cursor: pointer;
-  box-shadow: 0 8px 24px rgba(4, 18, 13, 0.32);
+  box-shadow: 0 8px 22px rgba(123, 52, 67, 0.12);
   transition: transform 0.28s var(--ease-silk), border-color 0.28s var(--ease-silk), background-color 0.28s var(--ease-silk);
 }
 
 .util-pill:hover {
   transform: translateY(-1px);
-  border-color: var(--blush);
-  background: rgba(15, 77, 58, 0.86);
+  border-color: var(--emerald);
+  background: #FFFDFB;
 }
 
 .util-pill:active {
@@ -230,13 +232,13 @@
 }
 
 .lang-opt {
-  opacity: 0.56;
+  opacity: 0.52;
   transition: opacity 0.25s ease, color 0.25s ease;
 }
 
 .lang-opt.is-active {
   opacity: 1;
-  color: var(--blush);
+  color: var(--emerald);
   font-weight: 600;
 }
 
@@ -262,14 +264,14 @@
   display: block;
 }
 
-/* Rose-Gold Shimmer Across Names & Pull Quote */
+/* Soft Peach-Gold Shimmer Across Names & Pull Quote */
 .shimmer-text {
   background-image: linear-gradient(
     112deg,
     var(--shimmer-base, var(--emerald)) 0%,
     var(--shimmer-base, var(--emerald)) 36%,
-    var(--shimmer-peak, var(--rose-gold)) 49%,
-    var(--shimmer-mid, #E9C7B9) 52%,
+    var(--shimmer-peak, #C96F66) 49%,
+    var(--shimmer-mid, #E5A08B) 52%,
     var(--shimmer-base, var(--emerald)) 65%,
     var(--shimmer-base, var(--emerald)) 100%
   );
@@ -303,7 +305,7 @@
   padding: 13px 28px;
   border-radius: var(--radius-pill);
   font-family: var(--font-body);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -323,28 +325,28 @@ html[lang="ta"] .btn-secondary {
 }
 
 .btn-primary {
-  color: var(--ivory);
-  background: linear-gradient(135deg, var(--emerald) 0%, #14624A 52%, var(--emerald-deep) 100%);
-  border-color: rgba(230, 194, 180, 0.58);
+  color: #FFF9F6;
+  background: linear-gradient(135deg, #944353 0%, #7B3443 55%, #652735 100%);
+  border-color: rgba(232, 176, 158, 0.7);
   box-shadow:
-    0 12px 30px rgba(7, 33, 25, 0.38),
-    0 0 24px rgba(197, 143, 126, 0.28),
-    inset 0 1px 0 rgba(255, 248, 238, 0.32);
+    0 12px 28px rgba(123, 52, 67, 0.28),
+    0 4px 12px rgba(212, 138, 120, 0.22),
+    inset 0 1px 0 rgba(255, 240, 234, 0.35);
 }
 
 .btn-primary:hover {
-  border-color: var(--blush);
+  background: linear-gradient(135deg, #A14C5D 0%, #863A4A 55%, #6E2C3B 100%);
   box-shadow:
-    0 16px 38px rgba(7, 33, 25, 0.45),
-    0 0 32px rgba(242, 201, 196, 0.42),
-    inset 0 1px 0 rgba(255, 248, 238, 0.45);
+    0 16px 34px rgba(123, 52, 67, 0.34),
+    0 6px 18px rgba(212, 138, 120, 0.30),
+    inset 0 1px 0 rgba(255, 240, 234, 0.48);
 }
 
 .btn-glow {
   position: absolute;
   inset: -2px;
   border-radius: inherit;
-  background: linear-gradient(110deg, transparent 22%, rgba(242, 201, 196, 0.34) 48%, transparent 72%);
+  background: linear-gradient(110deg, transparent 22%, rgba(255, 224, 212, 0.36) 48%, transparent 72%);
   transform: translateX(-110%);
   animation: btnSweep 4.8s ease-in-out infinite;
   pointer-events: none;
@@ -362,14 +364,14 @@ html[lang="ta"] .btn-secondary {
 .btn-secondary {
   color: var(--emerald);
   background: var(--ivory);
-  border-color: rgba(142, 90, 75, 0.45);
-  box-shadow: 0 8px 22px rgba(7, 33, 25, 0.12);
+  border-color: rgba(156, 84, 66, 0.42);
+  box-shadow: 0 8px 20px rgba(123, 52, 67, 0.08);
 }
 
 .btn-secondary:hover {
   background: var(--blush-soft);
-  border-color: var(--rose-gold-deep);
-  box-shadow: 0 12px 26px rgba(7, 33, 25, 0.18);
+  border-color: var(--emerald);
+  box-shadow: 0 12px 24px rgba(123, 52, 67, 0.14);
 }
 
 .btn-icon {
@@ -393,7 +395,7 @@ html[lang="ta"] .btn-secondary {
   position: absolute;
   border-radius: 50%;
   pointer-events: none;
-  background: radial-gradient(circle, rgba(242, 201, 196, 0.65) 0%, rgba(197, 143, 126, 0.12) 70%, transparent 100%);
+  background: radial-gradient(circle, rgba(255, 216, 206, 0.68) 0%, rgba(212, 138, 120, 0.16) 70%, transparent 100%);
   transform: scale(0);
   opacity: 0.9;
   animation: rippleExpand 0.65s var(--ease-silk) forwards;
@@ -422,8 +424,8 @@ html[lang="ta"] .btn-secondary {
   z-index: 2;
   background: radial-gradient(
     360px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(242, 201, 196, 0.26) 0%,
-    rgba(197, 143, 126, 0.10) 36%,
+    rgba(252, 206, 214, 0.32) 0%,
+    rgba(244, 199, 176, 0.16) 36%,
     transparent 68%
   );
   transition: opacity 0.35s ease;
@@ -441,8 +443,8 @@ html[lang="ta"] .btn-secondary {
 }
 
 .vine-divider--light {
-  color: var(--rose-gold-light);
-  margin: 0 auto 28px;
+  color: #B96B62;
+  margin: 0 auto 26px;
 }
 
 .vine-svg {
@@ -494,10 +496,10 @@ html[lang="ta"] .btn-secondary {
   z-index: 160;
   padding: 12px 22px;
   border-radius: var(--radius-pill);
-  background: var(--ivory);
-  color: var(--ink-light);
-  border: 1px solid var(--rose-gold);
-  box-shadow: 0 14px 36px rgba(4, 18, 13, 0.38);
+  background: var(--emerald);
+  color: #FFF9F6;
+  border: 1px solid var(--rose-gold-light);
+  box-shadow: 0 14px 32px rgba(123, 52, 67, 0.28);
   font-size: 0.88rem;
   font-weight: 500;
   text-align: center;
@@ -527,8 +529,8 @@ html[lang="ta"] .btn-secondary {
 
   html,
   body {
-    background: #FFF8EE !important;
-    color: #3B2A2A !important;
+    background: #FFF9F6 !important;
+    color: #42282B !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -558,10 +560,10 @@ html[lang="ta"] .btn-secondary {
     font-size: 0.78rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: #0F4D3A;
+    color: #7B3443;
     margin-bottom: 12px;
     padding-bottom: 8px;
-    border-bottom: 1px solid #C58F7E;
+    border-bottom: 1px solid #D48A78;
   }
 
   .invite-main,
@@ -576,16 +578,16 @@ html[lang="ta"] .btn-secondary {
 
   .shimmer-text {
     background: none !important;
-    -webkit-text-fill-color: #0F4D3A !important;
-    color: #0F4D3A !important;
+    -webkit-text-fill-color: #7B3443 !important;
+    color: #7B3443 !important;
   }
 
   .folio-card {
     box-shadow: none !important;
-    border: 1.5px solid #C58F7E !important;
+    border: 1.5px solid #D48A78 !important;
     padding: 24px 28px !important;
-    background: #FFF8EE !important;
-    color: #3B2A2A !important;
+    background: #FFFDFB !important;
+    color: #42282B !important;
     break-inside: avoid;
   }
 
@@ -602,9 +604,9 @@ html[lang="ta"] .btn-secondary {
 
   .info-card {
     box-shadow: none !important;
-    border: 1px solid #C58F7E !important;
+    border: 1px solid #D48A78 !important;
     background: #FFFFFF !important;
-    color: #3B2A2A !important;
+    color: #42282B !important;
     padding: 14px 12px !important;
   }
 
@@ -616,7 +618,7 @@ html[lang="ta"] .btn-secondary {
   .footer-closing,
   .compliments-heading,
   .compliments-line {
-    color: #0F4D3A !important;
+    color: #7B3443 !important;
   }
 
   .quote-frame {
@@ -624,8 +626,8 @@ html[lang="ta"] .btn-secondary {
   }
 
   .compliments-box {
-    border: 1px solid #C58F7E !important;
-    background: #FBF0EE !important;
+    border: 1px solid #D48A78 !important;
+    background: #FFF1EE !important;
     padding: 10px 18px !important;
   }
 

@@ -36,11 +36,11 @@
      1. INLINE SVG PARTICLE SHAPES (5-Petal Blossom, Heart, Gold Glitter)
      ========================================================================== */
   const PARTICLE_COLORS = [
-    "#FFF8EE", // jasmine ivory
-    "#F2C9C4", // blush rose
-    "#E6C2B4", // champagne rose-gold
-    "#C58F7E", // metallic rose-gold
-    "#F9DCD7", // soft petal pink
+    "#E58FA2", // baby rose pink
+    "#F2A689", // warm peach
+    "#C96F66", // rose-gold coral
+    "#9E485B", // deep rosewood accent
+    "#F7B8C5", // soft blush pink
   ];
 
   function createParticleSvg(kind, color) {
@@ -53,7 +53,7 @@
         `<ellipse cx="0" cy="-5.2" rx="2.9" ry="4.6" transform="rotate(144)" />` +
         `<ellipse cx="0" cy="-5.2" rx="2.9" ry="4.6" transform="rotate(216)" />` +
         `<ellipse cx="0" cy="-5.2" rx="2.9" ry="4.6" transform="rotate(288)" />` +
-        `<circle cx="0" cy="0" r="2.2" fill="#E6C2B4" />` +
+        `<circle cx="0" cy="0" r="2.2" fill="#FFF6F0" />` +
         `</g></svg>`
       );
     }
@@ -234,9 +234,9 @@
         swayAmp: 12 + Math.random() * 20,
         rot: Math.random() * Math.PI * 2,
         rotSpeed: (Math.random() - 0.5) * 0.9,
-        alpha: isJasmine ? 0.34 + Math.random() * 0.28 : 0.26 + Math.random() * 0.24,
+        alpha: isJasmine ? 0.56 + Math.random() * 0.28 : 0.40 + Math.random() * 0.28,
         kind: isJasmine ? "jasmine" : "rose",
-        tint: isJasmine ? "#FFF8EE" : (Math.random() < 0.6 ? "#F2C9C4" : "#D69E8E"),
+        tint: isJasmine ? "#FFFFFF" : (Math.random() < 0.55 ? "#F2A5B7" : "#F3BA9C"),
       };
     }
 
@@ -248,16 +248,19 @@
       ctx.fillStyle = p.tint;
 
       if (p.kind === "jasmine") {
-        /* Soft 5-petal tiny jasmine blossom silhouette */
+        /* Soft 5-petal tiny jasmine blossom with delicate peach edge */
+        ctx.strokeStyle = "rgba(212, 138, 120, 0.35)";
+        ctx.lineWidth = 0.6;
         for (let i = 0; i < 5; i++) {
           ctx.rotate((Math.PI * 2) / 5);
           ctx.beginPath();
           ctx.ellipse(0, -p.r * 0.72, p.r * 0.34, p.r * 0.62, 0, 0, Math.PI * 2);
           ctx.fill();
+          ctx.stroke();
         }
-        ctx.fillStyle = "#E6C2B4";
+        ctx.fillStyle = "#E59882";
         ctx.beginPath();
-        ctx.arc(0, 0, p.r * 0.26, 0, Math.PI * 2);
+        ctx.arc(0, 0, p.r * 0.28, 0, Math.PI * 2);
         ctx.fill();
       } else {
         /* Soft teardrop rose petal */

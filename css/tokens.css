@@ -1,36 +1,36 @@
 /* ============================================================================
-   DESIGN TOKENS — Rose-Gold Temple Garden
+   DESIGN TOKENS — Baby Pink & Peach Blossom Light Theme
    Tokens are overridden live from window.INVITE.theme.colors via config-apply.js
    ============================================================================ */
 :root {
-  /* Core Palette */
-  --emerald: #0F4D3A;
-  --emerald-deep: #0A2F24;
-  --emerald-night: #072119;
-  --emerald-soft: #15634B;
-  --rose-gold: #C58F7E;
-  --rose-gold-light: #E6C2B4;
-  --rose-gold-deep: #8E5A4B;
-  --blush: #F2C9C4;
-  --blush-soft: #FBF0EE;
-  --ivory: #FFF8EE;
-  --ivory-warm: #F7EDE0;
-  --ink-light: #3B2A2A;
-  --ink-muted: #634848;
-  --ink-dark: #F7EDE0;
+  /* Core Palette (Baby Pink, Soft Peach, Warm Cream & Deep Rosewood Ink) */
+  --emerald: #7B3443;           /* primary deep accent (headings, names, CTAs) */
+  --emerald-deep: #FBE3E7;      /* soft baby-pink canvas stop */
+  --emerald-night: #FDECE3;     /* soft peach canvas stop */
+  --emerald-soft: #944455;      /* hover rosewood */
+  --rose-gold: #D48A78;         /* peach rose-gold metallic accent */
+  --rose-gold-light: #E8B09E;   /* light peach rose-gold */
+  --rose-gold-deep: #9C5442;    /* accessible terracotta-rose text accent */
+  --blush: #FADCE2;             /* baby pink tint */
+  --blush-soft: #FFF1EE;        /* whisper blush surface */
+  --ivory: #FFFDFB;             /* elevated card surface */
+  --ivory-warm: #FFF6F0;        /* warm cream highlight */
+  --ink-light: #42282B;         /* crisp warm espresso-rose body text */
+  --ink-muted: #6C494E;         /* muted readable caption text */
+  --ink-dark: #42282B;          /* body text across light canvas */
 
-  /* Typography */
+  /* Typography — Legible yet Elegant Editorial Pairing */
   --font-display: 'Cormorant Garamond', 'Noto Serif Tamil', Georgia, serif;
-  --font-script: 'Pinyon Script', 'Cormorant Garamond', cursive;
+  --font-script: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Jost', 'Noto Serif Tamil', system-ui, -apple-system, sans-serif;
   --font-tamil: 'Noto Serif Tamil', 'Cormorant Garamond', serif;
 
   /* Surfaces & Lines */
-  --border-rose: rgba(197, 143, 126, 0.42);
-  --border-rose-strong: rgba(230, 194, 180, 0.62);
-  --border-ivory-card: rgba(142, 90, 75, 0.24);
-  --glass-emerald: rgba(10, 47, 36, 0.68);
-  --glass-pill: rgba(7, 33, 25, 0.72);
+  --border-rose: rgba(212, 138, 120, 0.44);
+  --border-rose-strong: rgba(156, 84, 66, 0.56);
+  --border-ivory-card: rgba(212, 138, 120, 0.36);
+  --glass-emerald: rgba(255, 253, 251, 0.78);
+  --glass-pill: rgba(255, 252, 249, 0.88);
 
   /* Radii */
   --radius-sm: 10px;
@@ -38,10 +38,10 @@
   --radius-lg: 26px;
   --radius-pill: 999px;
 
-  /* Shadows */
-  --shadow-card: 0 24px 60px rgba(4, 18, 13, 0.46), 0 4px 18px rgba(4, 18, 13, 0.28);
-  --shadow-soft: 0 14px 36px rgba(4, 18, 13, 0.26);
-  --shadow-ivory-inset: inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -1px 0 rgba(197, 143, 126, 0.25);
+  /* Soft Airy Shadows */
+  --shadow-card: 0 22px 54px rgba(123, 52, 67, 0.13), 0 6px 18px rgba(180, 108, 92, 0.10);
+  --shadow-soft: 0 12px 30px rgba(123, 52, 67, 0.10), 0 2px 10px rgba(180, 108, 92, 0.08);
+  --shadow-ivory-inset: inset 0 1px 0 rgba(255, 255, 255, 0.96), inset 0 -1px 0 rgba(212, 138, 120, 0.22);
 
   /* Motion */
   --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
@@ -55,7 +55,7 @@
 /* Tamil Typography Adjustments */
 html[lang="ta"] {
   --font-display: 'Noto Serif Tamil', 'Cormorant Garamond', serif;
-  --font-script: 'Noto Serif Tamil', 'Cormorant Garamond', serif;
+  --font-script: 'Noto Serif Tamil', 'Playfair Display', serif;
   --font-body: 'Noto Serif Tamil', 'Jost', system-ui, sans-serif;
 }
 
@@ -78,13 +78,16 @@ body {
   min-height: 100svh;
   font-family: var(--font-body);
   font-size: 16px;
+  font-weight: 400;
   line-height: 1.65;
   color: var(--ink-dark);
   background:
-    radial-gradient(circle at 18% 12%, rgba(242, 201, 196, 0.14) 0%, transparent 42%),
-    radial-gradient(circle at 84% 26%, rgba(197, 143, 126, 0.15) 0%, transparent 46%),
-    radial-gradient(circle at 50% 88%, rgba(21, 99, 75, 0.38) 0%, transparent 55%),
-    linear-gradient(170deg, var(--emerald-night) 0%, var(--emerald-deep) 44%, var(--emerald) 100%);
+    radial-gradient(circle at 12% 14%, rgba(255, 200, 212, 0.65) 0%, transparent 46%),
+    radial-gradient(circle at 88% 20%, rgba(255, 212, 186, 0.68) 0%, transparent 48%),
+    radial-gradient(circle at 50% 62%, rgba(255, 248, 244, 0.9) 0%, transparent 56%),
+    radial-gradient(circle at 22% 88%, rgba(252, 210, 220, 0.56) 0%, transparent 46%),
+    radial-gradient(circle at 82% 86%, rgba(255, 216, 194, 0.58) 0%, transparent 48%),
+    linear-gradient(165deg, #FFF7F3 0%, #FDEEE8 42%, #FCE3E9 78%, #FDECE2 100%);
   background-attachment: fixed;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
@@ -104,7 +107,7 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--blush);
+  outline: 2px solid var(--emerald);
   outline-offset: 3px;
 }
 

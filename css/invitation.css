@@ -1,5 +1,5 @@
 /* ============================================================================
-   INVITATION PAGE — 7 Editorial Rose-Gold Temple Garden Sections
+   INVITATION PAGE — 7 Editorial Baby Pink & Peach Blossom Sections
    ============================================================================ */
 
 /* Thin Top Scroll Progress Bar */
@@ -10,7 +10,7 @@
   right: 0;
   height: 3px;
   z-index: 80;
-  background: rgba(255, 248, 238, 0.08);
+  background: rgba(212, 138, 120, 0.16);
   pointer-events: none;
 }
 
@@ -19,7 +19,7 @@
   height: 100%;
   transform-origin: left center;
   transform: scaleX(0);
-  background: linear-gradient(90deg, var(--rose-gold) 0%, var(--blush) 50%, var(--rose-gold-light) 100%);
+  background: linear-gradient(90deg, #944353 0%, #D48A78 52%, #F2A58A 100%);
   will-change: transform;
 }
 
@@ -54,10 +54,10 @@
   margin: 0 0 8px;
   font-family: var(--font-body);
   font-size: 0.78rem;
-  font-weight: 500;
-  letter-spacing: 0.24em;
+  font-weight: 600;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--blush);
+  color: var(--rose-gold-deep);
 }
 
 html[lang="ta"] .section-eyebrow {
@@ -69,15 +69,15 @@ html[lang="ta"] .section-eyebrow {
 .section-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 5.2vw, 3.05rem);
-  font-weight: 500;
+  font-size: clamp(2rem, 5.2vw, 3rem);
+  font-weight: 600;
   line-height: 1.16;
-  color: var(--ivory-warm);
+  color: var(--emerald);
   text-wrap: balance;
 }
 
 html[lang="ta"] .section-title {
-  font-size: clamp(1.55rem, 4.4vw, 2.2rem);
+  font-size: clamp(1.52rem, 4.4vw, 2.15rem);
   line-height: 1.32;
 }
 
@@ -95,10 +95,11 @@ html[lang="ta"] .section-title {
   padding: clamp(36px, 6vw, 60px) clamp(20px, 5vw, 54px);
   border-radius: 30px;
   background:
-    radial-gradient(circle at 50% 0%, rgba(242, 201, 196, 0.34) 0%, transparent 45%),
-    linear-gradient(180deg, #FFFBF5 0%, var(--ivory) 62%, #FBF0EE 100%);
+    radial-gradient(circle at 50% 0%, rgba(250, 214, 222, 0.36) 0%, transparent 45%),
+    radial-gradient(circle at 100% 100%, rgba(255, 224, 206, 0.28) 0%, transparent 42%),
+    linear-gradient(180deg, #FFFFFF 0%, var(--ivory) 62%, #FFF5F2 100%);
   color: var(--ink-light);
-  border: 1px solid rgba(197, 143, 126, 0.62);
+  border: 1px solid rgba(212, 138, 120, 0.56);
   box-shadow: var(--shadow-card), var(--shadow-ivory-inset);
   text-align: center;
   overflow: hidden;
@@ -109,7 +110,7 @@ html[lang="ta"] .section-title {
   position: absolute;
   inset: 10px;
   border-radius: 22px;
-  border: 1px solid rgba(197, 143, 126, 0.32);
+  border: 1px solid rgba(212, 138, 120, 0.32);
   pointer-events: none;
 }
 
@@ -119,7 +120,7 @@ html[lang="ta"] .section-title {
   height: 48px;
   color: var(--rose-gold);
   pointer-events: none;
-  opacity: 0.72;
+  opacity: 0.78;
 }
 
 .folio-corner--tl { top: 14px; left: 14px; }
@@ -144,8 +145,8 @@ html[lang="ta"] .section-title {
   display: inline-block;
   padding: 5px 16px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(142, 90, 75, 0.3);
-  background: rgba(242, 201, 196, 0.25);
+  border: 1px solid rgba(212, 138, 120, 0.42);
+  background: rgba(250, 220, 226, 0.38);
   color: var(--emerald);
   font-family: var(--font-display);
   font-weight: 600;
@@ -156,7 +157,7 @@ html[lang="ta"] .section-title {
   margin: 0 auto 10px;
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 1.15rem;
+  font-size: 1.18rem;
   font-weight: 600;
   color: var(--emerald);
 }
@@ -167,30 +168,31 @@ html[lang="ta"] .folio-guest-line {
 }
 
 .folio-invite-sentence {
-  max-width: 60ch;
+  max-width: 58ch;
   margin: 0 auto 24px;
   font-family: var(--font-display);
-  font-size: clamp(1.16rem, 2.5vw, 1.38rem);
+  font-size: clamp(1.18rem, 2.5vw, 1.4rem);
   font-weight: 500;
-  line-height: 1.55;
+  line-height: 1.56;
   color: var(--ink-light);
+  text-wrap: balance;
 }
 
 html[lang="ta"] .folio-invite-sentence {
-  font-size: clamp(0.98rem, 2.2vw, 1.14rem);
+  font-size: clamp(0.98rem, 2.2vw, 1.12rem);
   line-height: 1.72;
 }
 
-/* Couple Centerpiece (Bride First) */
+/* Couple Centerpiece (Bride First) — Legible Editorial Playfair Display */
 .folio-couple {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 8px;
   margin: 6px 0 8px;
-  --shimmer-base: #0F4D3A;
-  --shimmer-peak: #C58F7E;
-  --shimmer-mid: #E6C2B4;
+  --shimmer-base: #7B3443;
+  --shimmer-peak: #C96F66;
+  --shimmer-mid: #E5A08B;
 }
 
 .folio-person {
@@ -202,24 +204,28 @@ html[lang="ta"] .folio-invite-sentence {
 .folio-name {
   margin: 0;
   font-family: var(--font-script);
-  font-size: clamp(2.35rem, 8.8vw, 3.85rem);
-  font-weight: 400;
-  line-height: 1.14;
-  padding: 2px 8px 4px;
+  font-size: clamp(1.85rem, 6.8vw, 2.95rem);
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: -0.01em;
+  line-height: 1.18;
+  padding: 2px 8px 3px;
   max-width: 100%;
 }
 
 html[lang="ta"] .folio-name {
   font-family: var(--font-tamil);
-  font-size: clamp(1.45rem, 5.2vw, 2.2rem);
+  font-size: clamp(1.42rem, 5vw, 2.15rem);
   font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0;
   line-height: 1.35;
 }
 
 .folio-qual {
-  margin: 2px 0 0;
+  margin: 3px 0 0;
   font-family: var(--font-body);
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   color: var(--rose-gold-deep);
@@ -245,7 +251,7 @@ html[lang="ta"] .folio-name {
   font-family: var(--font-display);
   font-style: italic;
   font-size: 1.35rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.12em;
   color: var(--rose-gold-deep);
   white-space: nowrap;
@@ -273,15 +279,15 @@ html[lang="ta"] .folio-weds {
   justify-content: center;
   padding: 18px 16px;
   border-radius: var(--radius-md);
-  background: rgba(251, 240, 238, 0.52);
-  border: 1px solid rgba(197, 143, 126, 0.28);
+  background: linear-gradient(160deg, rgba(255, 240, 236, 0.72) 0%, rgba(252, 232, 236, 0.56) 100%);
+  border: 1px solid rgba(212, 138, 120, 0.34);
   height: 100%;
 }
 
 .parent-heading {
   margin: 0 0 6px;
   font-family: var(--font-body);
-  font-size: 0.72rem;
+  font-size: 0.73rem;
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -291,7 +297,7 @@ html[lang="ta"] .folio-weds {
 html[lang="ta"] .parent-heading {
   letter-spacing: 0.04em;
   text-transform: none;
-  font-size: 0.84rem;
+  font-size: 0.85rem;
 }
 
 .parent-relation {
@@ -299,6 +305,7 @@ html[lang="ta"] .parent-heading {
   font-family: var(--font-display);
   font-style: italic;
   font-size: 1rem;
+  font-weight: 500;
   color: var(--ink-muted);
 }
 
@@ -314,8 +321,8 @@ html[lang="ta"] .parent-relation {
   align-items: center;
   gap: 2px;
   font-family: var(--font-display);
-  font-size: clamp(1.22rem, 3.2vw, 1.42rem);
-  font-weight: 600;
+  font-size: clamp(1.24rem, 3.2vw, 1.44rem);
+  font-weight: 700;
   line-height: 1.38;
   color: var(--emerald);
 }
@@ -350,7 +357,7 @@ html[lang="ta"] .parent-names {
   height: 9px;
   transform: rotate(45deg);
   border: 1px solid var(--rose-gold-deep);
-  background: var(--blush);
+  background: #F9CFD6;
   flex-shrink: 0;
 }
 
@@ -396,35 +403,35 @@ html[lang="ta"] .parent-names {
   justify-content: center;
   padding: clamp(16px, 3.2vw, 28px) clamp(6px, 1.5vw, 14px);
   border-radius: var(--radius-md);
-  background: linear-gradient(160deg, rgba(255, 248, 238, 0.11) 0%, rgba(10, 47, 36, 0.52) 100%);
-  border: 1px solid rgba(230, 194, 180, 0.34);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 241, 238, 0.78) 100%);
+  border: 1px solid rgba(212, 138, 120, 0.45);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  box-shadow: var(--shadow-soft);
+  box-shadow: var(--shadow-soft), var(--shadow-ivory-inset);
 }
 
 .count-value {
   font-family: var(--font-display);
-  font-size: clamp(1.95rem, 7vw, 3.45rem);
-  font-weight: 500;
+  font-size: clamp(1.95rem, 7vw, 3.4rem);
+  font-weight: 600;
   line-height: 1.05;
-  color: var(--ivory);
+  color: var(--emerald);
   font-variant-numeric: tabular-nums;
 }
 
 .count-label {
   margin-top: 8px;
-  font-size: clamp(0.66rem, 2.1vw, 0.78rem);
-  font-weight: 500;
-  letter-spacing: 0.18em;
+  font-size: clamp(0.68rem, 2.1vw, 0.78rem);
+  font-weight: 600;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--blush);
+  color: var(--rose-gold-deep);
 }
 
 html[lang="ta"] .count-label {
   text-transform: none;
   letter-spacing: 0.02em;
-  font-size: clamp(0.66rem, 2vw, 0.8rem);
+  font-size: clamp(0.68rem, 2vw, 0.82rem);
 }
 
 .countdown-state {
@@ -432,29 +439,32 @@ html[lang="ta"] .count-label {
   margin: 0 auto;
   padding: 28px 24px;
   border-radius: var(--radius-lg);
-  background: rgba(255, 248, 238, 0.09);
-  border: 1px solid rgba(230, 194, 180, 0.42);
-  --shimmer-base: #F7EDE0;
-  --shimmer-peak: #C58F7E;
-  --shimmer-mid: #F2C9C4;
+  background: rgba(255, 253, 251, 0.85);
+  border: 1px solid rgba(212, 138, 120, 0.5);
+  box-shadow: var(--shadow-soft);
+  --shimmer-base: #7B3443;
+  --shimmer-peak: #C96F66;
+  --shimmer-mid: #E5A08B;
 }
 
 .countdown-state-title {
   margin: 0 0 10px;
   font-family: var(--font-script);
-  font-size: clamp(2.2rem, 7vw, 3rem);
-  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(1.95rem, 6vw, 2.65rem);
+  font-weight: 600;
 }
 
 html[lang="ta"] .countdown-state-title {
   font-family: var(--font-tamil);
+  font-style: normal;
   font-size: clamp(1.4rem, 4.5vw, 1.9rem);
   font-weight: 700;
 }
 
 .countdown-state-body {
   margin: 0;
-  color: var(--ivory-warm);
+  color: var(--ink-light);
   font-size: 1rem;
 }
 
@@ -463,8 +473,9 @@ html[lang="ta"] .countdown-state-title {
   margin: 26px auto 0;
   font-family: var(--font-display);
   font-style: italic;
-  font-size: clamp(1.06rem, 2.6vw, 1.26rem);
-  color: var(--blush);
+  font-size: clamp(1.12rem, 2.6vw, 1.32rem);
+  font-weight: 500;
+  color: var(--ink-muted);
   text-wrap: balance;
 }
 
@@ -499,10 +510,10 @@ html[lang="ta"] .countdown-quote {
   padding: 30px 22px 26px;
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(circle at 50% 0%, rgba(242, 201, 196, 0.30) 0%, transparent 50%),
-    linear-gradient(180deg, #FFFBF5 0%, var(--ivory) 100%);
+    radial-gradient(circle at 50% 0%, rgba(250, 220, 226, 0.40) 0%, transparent 50%),
+    linear-gradient(180deg, #FFFFFF 0%, var(--ivory) 100%);
   color: var(--ink-light);
-  border: 1px solid rgba(197, 143, 126, 0.52);
+  border: 1px solid rgba(212, 138, 120, 0.48);
   box-shadow: var(--shadow-soft), var(--shadow-ivory-inset);
   overflow: hidden;
   height: 100%;
@@ -510,8 +521,8 @@ html[lang="ta"] .countdown-quote {
 }
 
 .info-card:hover {
-  border-color: var(--rose-gold-deep);
-  box-shadow: 0 20px 44px rgba(4, 18, 13, 0.32), var(--shadow-ivory-inset);
+  border-color: var(--emerald);
+  box-shadow: 0 20px 40px rgba(123, 52, 67, 0.16), var(--shadow-ivory-inset);
 }
 
 .info-icon-wrap {
@@ -521,8 +532,8 @@ html[lang="ta"] .countdown-quote {
   place-items: center;
   margin-bottom: 14px;
   border-radius: 50%;
-  background: rgba(15, 77, 58, 0.08);
-  border: 1px solid rgba(197, 143, 126, 0.5);
+  background: linear-gradient(145deg, rgba(250, 220, 226, 0.72) 0%, rgba(255, 224, 206, 0.68) 100%);
+  border: 1px solid rgba(212, 138, 120, 0.55);
   color: var(--emerald);
   transform: translate3d(var(--ix, 0px), var(--iy, 0px), 0);
   transition: transform 0.22s ease-out;
@@ -551,8 +562,9 @@ html[lang="ta"] .info-label {
 .info-primary {
   margin: 0 0 2px;
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 1.16rem;
   font-style: italic;
+  font-weight: 500;
   color: var(--ink-muted);
 }
 
@@ -565,7 +577,7 @@ html[lang="ta"] .info-primary {
   margin: 0 0 10px;
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 3.2vw, 1.78rem);
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.2;
   color: var(--emerald);
 }
@@ -583,19 +595,15 @@ html[lang="ta"] .info-highlight {
 .info-venue-name {
   margin: 0 0 6px;
   font-family: var(--font-display);
-  font-size: 1.1rem;
-  font-weight: 600;
+  font-size: 1.14rem;
+  font-weight: 700;
   line-height: 1.35;
   color: var(--ink-light);
 }
 
-.info-venue-name .venue-unbroken {
-  display: inline;
-}
-
 .info-meta {
   margin: 0;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   line-height: 1.55;
   color: var(--ink-muted);
 }
@@ -604,9 +612,9 @@ html[lang="ta"] .info-highlight {
   margin: 12px 0 0;
   padding: 5px 14px;
   border-radius: var(--radius-pill);
-  background: rgba(242, 201, 196, 0.34);
-  border: 1px solid rgba(197, 143, 126, 0.48);
-  font-size: 0.8rem;
+  background: linear-gradient(90deg, rgba(250, 220, 226, 0.56) 0%, rgba(255, 226, 210, 0.56) 100%);
+  border: 1px solid rgba(212, 138, 120, 0.48);
+  font-size: 0.82rem;
   font-weight: 500;
   color: var(--emerald);
 }
@@ -618,7 +626,7 @@ html[lang="ta"] .info-highlight {
 }
 
 /* ============================================================================
-   SECTION 4 — Minimal Pull Quote
+   SECTION 4 — Minimal Pull Quote (Legible Playfair Display Italic)
    ============================================================================ */
 .section-quote {
   padding-top: clamp(28px, 4vw, 48px);
@@ -637,14 +645,14 @@ html[lang="ta"] .info-highlight {
   gap: 14px;
   width: min(300px, 76%);
   margin: 0 auto;
-  color: var(--rose-gold-light);
-  opacity: 0.78;
+  color: var(--rose-gold-deep);
+  opacity: 0.72;
 }
 
 .quote-rule span {
   flex: 1;
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--rose-gold-light), transparent);
+  background: linear-gradient(90deg, transparent, var(--rose-gold), transparent);
 }
 
 .quote-rule svg {
@@ -654,31 +662,34 @@ html[lang="ta"] .info-highlight {
 
 .pull-quote {
   margin: 26px auto 14px;
-  max-width: 26ch;
+  max-width: 28ch;
   font-family: var(--font-script);
-  font-size: clamp(1.95rem, 6vw, 3rem);
-  font-weight: 400;
-  line-height: 1.3;
-  --shimmer-base: #F7EDE0;
-  --shimmer-peak: #C58F7E;
-  --shimmer-mid: #F2C9C4;
+  font-style: italic;
+  font-size: clamp(1.38rem, 4.1vw, 2.05rem);
+  font-weight: 500;
+  line-height: 1.48;
+  text-wrap: balance;
+  --shimmer-base: #7B3443;
+  --shimmer-peak: #C96F66;
+  --shimmer-mid: #E5A08B;
 }
 
 html[lang="ta"] .pull-quote {
   font-family: var(--font-tamil);
+  font-style: normal;
   font-size: clamp(1.16rem, 3.6vw, 1.56rem);
-  font-weight: 500;
-  line-height: 1.7;
+  font-weight: 600;
+  line-height: 1.72;
   max-width: 34ch;
 }
 
 .pull-quote-attr {
   margin: 0 0 26px;
   font-size: 0.78rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--blush);
+  color: var(--rose-gold-deep);
 }
 
 html[lang="ta"] .pull-quote-attr {
@@ -702,26 +713,27 @@ html[lang="ta"] .pull-quote-attr {
   min-height: 44px;
   padding: 10px 20px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(230, 194, 180, 0.42);
-  background: rgba(10, 47, 36, 0.52);
-  color: var(--ivory-warm);
+  border: 1px solid rgba(212, 138, 120, 0.56);
+  background: rgba(255, 253, 251, 0.86);
+  color: var(--emerald);
   font-size: 0.86rem;
   font-weight: 500;
   letter-spacing: 0.04em;
   cursor: pointer;
+  box-shadow: 0 6px 16px rgba(123, 52, 67, 0.07);
   transition: transform 0.25s var(--ease-silk), background-color 0.28s ease, color 0.28s ease, border-color 0.28s ease;
 }
 
 .venue-tab:hover {
-  border-color: var(--blush);
+  border-color: var(--emerald);
   transform: translateY(-1px);
 }
 
 .venue-tab[aria-selected="true"] {
-  background: var(--ivory);
-  color: var(--emerald);
-  border-color: var(--rose-gold);
-  box-shadow: 0 10px 26px rgba(4, 18, 13, 0.34);
+  background: linear-gradient(135deg, #944353 0%, #7B3443 100%);
+  color: #FFF9F6;
+  border-color: #7B3443;
+  box-shadow: 0 10px 24px rgba(123, 52, 67, 0.22);
   font-weight: 600;
 }
 
@@ -732,9 +744,9 @@ html[lang="ta"] .pull-quote-attr {
 
 .venue-panel {
   border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, #FFFBF5 0%, var(--ivory) 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--ivory) 100%);
   color: var(--ink-light);
-  border: 1px solid rgba(197, 143, 126, 0.55);
+  border: 1px solid rgba(212, 138, 120, 0.54);
   box-shadow: var(--shadow-card);
   overflow: hidden;
 }
@@ -742,7 +754,7 @@ html[lang="ta"] .pull-quote-attr {
 .venue-panel-head {
   padding: 24px 24px 18px;
   text-align: center;
-  border-bottom: 1px solid rgba(197, 143, 126, 0.26);
+  border-bottom: 1px solid rgba(212, 138, 120, 0.28);
 }
 
 .venue-role {
@@ -763,8 +775,8 @@ html[lang="ta"] .venue-role {
 .venue-name {
   margin: 0 0 6px;
   font-family: var(--font-display);
-  font-size: clamp(1.38rem, 3.6vw, 1.85rem);
-  font-weight: 600;
+  font-size: clamp(1.4rem, 3.6vw, 1.88rem);
+  font-weight: 700;
   line-height: 1.25;
   color: var(--emerald);
 }
@@ -777,7 +789,7 @@ html[lang="ta"] .venue-role {
 
 .venue-time {
   margin: 0;
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 500;
   color: var(--ink-muted);
 }
@@ -787,7 +799,7 @@ html[lang="ta"] .venue-role {
   width: 100%;
   aspect-ratio: 16 / 9;
   min-height: 240px;
-  background: linear-gradient(135deg, #EFE5D8 0%, #E7F0EC 100%);
+  background: linear-gradient(135deg, #FDEEEF 0%, #FCEBE1 100%);
   display: grid;
   place-items: center;
 }
@@ -821,10 +833,10 @@ html[lang="ta"] .venue-role {
   padding: clamp(28px, 4.5vw, 42px) clamp(20px, 4vw, 36px);
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(circle at 50% 0%, rgba(242, 201, 196, 0.30) 0%, transparent 55%),
-    linear-gradient(180deg, #FFFBF5 0%, var(--ivory) 100%);
+    radial-gradient(circle at 50% 0%, rgba(250, 220, 226, 0.36) 0%, transparent 55%),
+    linear-gradient(180deg, #FFFFFF 0%, var(--ivory) 100%);
   color: var(--ink-light);
-  border: 1px solid rgba(197, 143, 126, 0.56);
+  border: 1px solid rgba(212, 138, 120, 0.52);
   box-shadow: var(--shadow-card), var(--shadow-ivory-inset);
   text-align: center;
   overflow: hidden;
@@ -833,15 +845,15 @@ html[lang="ta"] .venue-role {
 .actions-heading {
   margin: 0 0 8px;
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 4.5vw, 2.3rem);
-  font-weight: 600;
+  font-size: clamp(1.78rem, 4.5vw, 2.34rem);
+  font-weight: 700;
   color: var(--emerald);
 }
 
 .actions-sub {
   max-width: 46ch;
   margin: 0 auto 24px;
-  font-size: 0.94rem;
+  font-size: 0.96rem;
   color: var(--ink-muted);
   text-wrap: balance;
 }
@@ -868,7 +880,7 @@ html[lang="ta"] .venue-role {
   margin: 18px 0 26px;
 }
 
-/* Tactile Raised Rose-Gold Medallion Button (looks naturally inviting) */
+/* Tactile Raised Baby-Pink & Peach-Gold Medallion Button */
 .crest-medallion {
   position: relative;
   width: 132px;
@@ -880,7 +892,7 @@ html[lang="ta"] .venue-role {
   cursor: pointer;
   display: grid;
   place-items: center;
-  color: var(--rose-gold-light);
+  color: var(--rose-gold-deep);
   transition: transform 0.35s var(--ease-spring);
 }
 
@@ -897,7 +909,7 @@ html[lang="ta"] .venue-role {
   inset: 0;
   width: 100%;
   height: 100%;
-  color: var(--rose-gold-light);
+  color: #B96B62;
   animation: slowSpin 32s linear infinite;
 }
 
@@ -910,20 +922,20 @@ html[lang="ta"] .venue-role {
   place-items: center;
   overflow: hidden;
   background:
-    radial-gradient(circle at 32% 24%, #F8DDD5 0%, #DFB3A3 26%, var(--rose-gold) 62%, #8F5B4C 100%);
-  border: 2px solid var(--ivory);
+    radial-gradient(circle at 30% 24%, #FFF6F4 0%, #FBD6DD 28%, #F4C3AD 62%, #D48A78 100%);
+  border: 2.5px solid #FFFFFF;
   box-shadow:
-    0 14px 30px rgba(4, 18, 13, 0.52),
-    0 4px 0 #7E4E40,
-    0 0 28px rgba(242, 201, 196, 0.34),
-    inset 0 3px 8px rgba(255, 250, 244, 0.65),
-    inset 0 -4px 10px rgba(84, 46, 37, 0.42);
+    0 14px 28px rgba(123, 52, 67, 0.24),
+    0 4px 0 #B36A5A,
+    0 0 26px rgba(248, 198, 206, 0.55),
+    inset 0 3px 8px rgba(255, 255, 255, 0.85),
+    inset 0 -4px 10px rgba(156, 84, 66, 0.28);
 }
 
 .medallion-sheen {
   position: absolute;
   inset: 0;
-  background: linear-gradient(125deg, transparent 24%, rgba(255, 255, 255, 0.55) 46%, transparent 66%);
+  background: linear-gradient(125deg, transparent 24%, rgba(255, 255, 255, 0.72) 46%, transparent 66%);
   transform: translateX(-120%);
   animation: btnSweep 5.2s ease-in-out infinite;
   pointer-events: none;
@@ -933,11 +945,11 @@ html[lang="ta"] .venue-role {
   position: relative;
   z-index: 1;
   font-family: var(--font-display);
-  font-size: 1.4rem;
+  font-size: 1.44rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: var(--emerald-night);
-  text-shadow: 0 1px 0 rgba(255, 248, 238, 0.6);
+  color: var(--emerald);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75);
   white-space: nowrap;
 }
 
@@ -945,14 +957,14 @@ html[lang="ta"] .venue-role {
   position: absolute;
   inset: 12px;
   border-radius: 50%;
-  border: 2px solid var(--blush);
+  border: 2px solid #D48A78;
   opacity: 0;
   pointer-events: none;
 }
 
 .medallion-halo--outer {
   inset: 4px;
-  border-color: var(--rose-gold-light);
+  border-color: #E39FA8;
 }
 
 .crest-medallion.is-bursting .medallion-halo {
@@ -987,10 +999,10 @@ html[lang="ta"] .venue-role {
 .footer-hashtag {
   margin: 0 0 22px;
   font-family: var(--font-display);
-  font-size: clamp(1.22rem, 3.2vw, 1.48rem);
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  color: var(--rose-gold-light);
+  font-size: clamp(1.25rem, 3.2vw, 1.52rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--emerald);
 }
 
 .compliments-box {
@@ -998,17 +1010,18 @@ html[lang="ta"] .venue-role {
   margin: 0 auto 22px;
   padding: 18px 24px;
   border-radius: var(--radius-md);
-  background: rgba(255, 248, 238, 0.08);
-  border: 1px solid rgba(230, 194, 180, 0.34);
+  background: rgba(255, 253, 251, 0.82);
+  border: 1px solid rgba(212, 138, 120, 0.44);
+  box-shadow: 0 10px 26px rgba(123, 52, 67, 0.08);
 }
 
 .compliments-heading {
   margin: 0 0 4px;
   font-size: 0.76rem;
-  font-weight: 500;
-  letter-spacing: 0.2em;
+  font-weight: 600;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--blush);
+  color: var(--rose-gold-deep);
 }
 
 html[lang="ta"] .compliments-heading {
@@ -1020,9 +1033,9 @@ html[lang="ta"] .compliments-heading {
 .compliments-line {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.18rem, 3vw, 1.38rem);
-  font-weight: 600;
-  color: var(--ivory);
+  font-size: clamp(1.22rem, 3vw, 1.44rem);
+  font-weight: 700;
+  color: var(--emerald);
 }
 
 .footer-closing {
@@ -1030,13 +1043,14 @@ html[lang="ta"] .compliments-heading {
   max-width: 44ch;
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 1.06rem;
-  color: rgba(247, 237, 224, 0.86);
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: var(--ink-muted);
 }
 
 html[lang="ta"] .footer-closing {
   font-style: normal;
-  font-size: 0.92rem;
+  font-size: 0.94rem;
 }
 
 @media (max-width: 400px) {
@@ -1045,7 +1059,7 @@ html[lang="ta"] .footer-closing {
   }
 
   .folio-name {
-    font-size: clamp(2.05rem, 10vw, 2.5rem);
+    font-size: clamp(1.62rem, 7.6vw, 2.1rem);
   }
 
   .parent-panel {

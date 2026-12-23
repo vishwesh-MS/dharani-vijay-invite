@@ -10,7 +10,7 @@ window.INVITE = {
   meta: {
     siteUrl: "https://dharani-vijay-wedding.vercel.app/",
     ogImage: "https://dharani-vijay-wedding.vercel.app/preview.jpg",
-    themeColor: "#0F4D3A",
+    themeColor: "#FCE2E7",
     defaultLang: "en",
     title: {
       cover: {
@@ -30,20 +30,20 @@ window.INVITE = {
 
   theme: {
     colors: {
-      primary: "#0F4D3A",
-      deepBg: "#0A2F24",
-      nightBg: "#072119",
-      primarySoft: "#15634B",
-      accent: "#C58F7E",
-      accentLight: "#E6C2B4",
-      accentDeep: "#8E5A4B",
-      blush: "#F2C9C4",
-      blushSoft: "#FBF0EE",
-      ivory: "#FFF8EE",
-      ivoryWarm: "#F7EDE0",
-      inkLight: "#3B2A2A",
-      inkMuted: "#634848",
-      inkDark: "#F7EDE0",
+      primary: "#7B3443",
+      deepBg: "#FBE3E7",
+      nightBg: "#FDECE3",
+      primarySoft: "#944455",
+      accent: "#D48A78",
+      accentLight: "#E8B09E",
+      accentDeep: "#9C5442",
+      blush: "#FADCE2",
+      blushSoft: "#FFF1EE",
+      ivory: "#FFFDFB",
+      ivoryWarm: "#FFF6F0",
+      inkLight: "#42282B",
+      inkMuted: "#6C494E",
+      inkDark: "#42282B",
     },
   },
 
