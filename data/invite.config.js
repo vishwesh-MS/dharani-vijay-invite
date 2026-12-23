@@ -8,8 +8,8 @@
  */
 window.INVITE = {
   meta: {
-    siteUrl: "https://dharani-vijay-invite.vercel.app/",
-    ogImage: "https://dharani-vijay-invite.vercel.app/preview.jpg",
+    siteUrl: "https://dharani-vijay-wedding.vercel.app/",
+    ogImage: "https://dharani-vijay-wedding.vercel.app/preview.jpg",
     themeColor: "#0F4D3A",
     defaultLang: "en",
     title: {
